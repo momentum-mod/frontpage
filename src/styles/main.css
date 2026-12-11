@@ -802,6 +802,7 @@ section#Features {
     grid-template-rows: repeat(2, auto);
     gap: 0.75rem;
     width: 100%;
+    backdrop-filter: blur(0.75rem);
 
     .scroll-wrapper {
       position: relative;
@@ -828,7 +829,6 @@ section#Features {
       padding: 0.25rem;
       border-radius: 0.25rem;
       border: 1px solid rgb(255 255 255 / 0.125);
-      backdrop-filter: blur(0.75rem);
       background-color: rgba(157, 219, 255, 0.0675);
       box-shadow:
         0 1px 0.5rem rgb(0 0 0 / 0.2),
