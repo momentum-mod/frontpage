@@ -317,17 +317,17 @@
       "github": "patrickmoc"
     },
     {
-      "id": "Lumia",
-      "username": "Lumia",
-      "name": "",
+      "id": "MonjyaJlabt",
+      "username": "Monjya Jlabt",
+      "name": "Mohamed Amine, Ben Jemaa",
       "type": "team",
-      "roles": "Game Programmer",
+      "roles": "Web Developer, Game HUD Programmer",
       "pronouns": "",
-      "bio": "",
-      "steam": "",
-      "discord": "lumia7424",
-      "email": "",
-      "github": ""
+      "bio": "Surf and BHOP enjoyer. I enjoy developing and implementing Quality of Life features that make the players' experience better.",
+      "steam": "76561198145140022",
+      "discord": "blackalbino1",
+      "email": "aminebenjemaa857@gmail.com",
+      "github": "MedAmine121"
     }
   ],
   "emeritus": [
@@ -419,6 +419,19 @@
       "bio": "",
       "steam": "",
       "discord": "Xtra_Festive#8021",
+      "email": "",
+      "github": ""
+    },
+    {
+      "id": "Lumia",
+      "username": "Lumia",
+      "name": "Lynn L. ",
+      "type": "emeritus",
+      "roles": "Game Programmer",
+      "pronouns": "she/her",
+      "bio": "",
+      "steam": "",
+      "discord": "lumia7424",
       "email": "",
       "github": ""
     },
